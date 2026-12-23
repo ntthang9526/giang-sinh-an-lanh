@@ -1,0 +1,12 @@
+{
+  "name": "giang-sinh-an-lanh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trang web thiệp chúc mừng Giáng Sinh phong cách Ấm áp Cổ điển với nhạc nền nhẹ nhàng và lời chúc cá nhân hóa.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
